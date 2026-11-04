@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sprint 2 | Project</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./main.js" defer></script>
+</head>
+
+<body>
+
+    <main class="article">
+
+        <!-- Hero -->
+        <header class="hero">
+            <div class="hero__content">
+                <span class="eyebrow">Project · Sprint 02</span>
+                <h1>Van vrolijke AI naar een duistere simulatie.</h1>
+                <p class="hero__intro">
+                    Tijdens sprint 2 lag de focus op het bouwen van de simulatie-interface, 
+                    het integreren van CCTV-camerabeelden en het testen van de eerste angstaanjagende interacties.
+                </p>
+            </div>
+
+            <div class="hero__number" aria-hidden="true">
+                02
+            </div>
+        </header>
+
+
+        <!-- Sectie 1: De Interface & Marf -->
+        <section class="section">
+            <div class="section__label">
+                <span>01</span>
+                <p>De Interface & Scripting</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    De basis van de simulatie begon bij het vormgeven van de AI-identiteit en de pioneering code-experimenten.
+                </p>
+
+                <p>
+                    Ik wilde in eerste instantie een ogenschijnlijk normaal, vriendelijk smiley-gezichtje voor de AI gebruiken. Hierbij dacht ik aan 'Marf'. Met een simpel script en AI ben ik gaan experimenteren om de dynamiek te verkennen.
+                </p>
+
+                <!-- COLLAGE: Hier laten we het proces van vrolijk naar eng zien -->
+                <div class="collage">
+                    <!-- Grote afbeelding links: Het originele Marf gezicht -->
+                    <div class="collage__item collage__item--large">
+                        <!-- PLAATS HIER: De foto van Marf -->
+                        <img src="./images/Marf.webp" alt="AI Interface concept gebaseerd op Marf">
+                    </div>
+
+                    <!-- Rechts boven: De video van het eerste simpele prototype -->
+                    <div class="collage__item collage__item--top">
+                        <!-- PLAATS HIER: De video van het eerste prototype -->
+                        <video src="./videos/prototype-v1.mp4" controls style="width:100%; height:100%; object-fit:cover;"></video>
+                    </div>
+
+                    <!-- Rechts onder: De video van Versie 2 van de simulatie (met de glitches) -->
+                    <div class="collage__item collage__item--bottom">
+                        <!-- PLAATS HIER: De video van versie 2 van de simulatie -->
+                        <video src="./videos/simulatie-v2.mp4" controls style="width:100%; height:100%; object-fit:cover;"></video>
+                    </div>
+
+                    <!-- Brede balk onder: Toelichting over de evolutie -->
+                    <div class="collage__item collage__item--wide" style="display: flex; align-items: center; padding: 30px; background: var(--surface);">
+                        <div>
+                            <span class="eyebrow" style="margin-bottom: 10px;">Evolutie van de interface</span>
+                            <p style="margin: 0; font-size: 0.9rem;">
+                                Van het statische, vriendelijke gezicht van Marf (links) via het eerste werkende script (rechtsboven) naar Versie 2 (rechtsonder) waarin glitches, visuele storingen en het vernieuwde herstartscherm zijn doorgevoerd om het daadwerkelijk eng te maken.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <p>
+                    Hoewel dit eerste prototype technisch goed functioneerde, miste het de beoogde spanning. Het voelde nog niet eng genoeg. Om de sfeer grimmiger te maken, ben ik aan de slag gegaan met het toevoegen van glitches, een realistischer restart-scherm én ondertiteling om de toegankelijkheid te waarborgen.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Sectie 2: Testen & Stemmenstrijd -->
+        <section class="section">
+            <div class="section__label">
+                <span>02</span>
+                <p>User Testing Inzichten</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Tijdens de testsessies liepen we tegen kritieke uitdagingen aan op het gebied van audio en verstaanbaarheid.
+                </p>
+
+                <div class="insight">
+                    <div class="insight__quote">
+                        "De robotstem was lastig te verstaan, maar een vriendelijke secretaresse-stem haalde alle spanning weg."
+                    </div>
+                    <div class="insight__text">
+                        <span class="insight__label">Test Resultaat</span>
+                        <p>
+                            Gebruikers gaven aan de stem moeilijk te kunnen volgen. Na een discussie over een te vriendelijke 'secretaresse-stem' heb ik gepusht om de angstaanjagende robotstem te behouden, ondersteund door permanente ondertiteling gedurende de hele ervaring.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sectie 3: Dashboard & Het Operator Perspectief -->
+        <section class="section">
+            <div class="section__label">
+                <span>03</span>
+                <p>Het Dashboard</p>
+            </div>
+
+            <div class="section__content">
+                <p>
+                    Parallel aan de simulatie lag mijn focus op het 'Wizard of Oz'-dashboard. Het idee was dat de simulatie op één scherm draait, terwijl de operator de ervaring vanaf een ander scherm volledig kan aansturen. Dit is vlak voor de deadline in elkaar gezet. Het werkte technisch feilloos, al ontbrak de nodige styling nog.
+                </p>
+
+                <!-- FEATURED IMAGE: Het plaatje van hoe je dashboard er nu uitziet -->
+                <div class="featured-image">
+                    <!-- PLAATS HIER: Het plaatje van je dashboard (v1) -->
+                    <img src="./images/dashboard-v1.png" alt="Screenshot van het huidige prototype dashboard">
+                    <div class="caption">Screenshot van het last-minute gebouwde dashboard met de live camera-output, timer en bedieningsknoppen.</div>
+                </div>
+
+                <p>
+                    Mijn rol tijdens de simulaties was het observeren van het menselijk gedrag. Op basis van een gouden tip heb ik de CCTV-camera-output live in mijn dashboard gezet. 
+                </p>
+
+                <h3 style="margin-top: 40px; margin-bottom: 20px;">Huidige Dashboard Functionaliteiten (v1.0)</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <span class="feature__number">01</span>
+                        <h3>Tijdsduur</h3>
+                        <p>Bijhouden van de actieve sessietijd van de gebruiker.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__number">02</span>
+                        <h3>CCTV Live Feed</h3>
+                        <p>Directe camera-output om gedrag en concentratie te monitoren.</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__number">03</span>
+                        <h3>Systeemonderbreking</h3>
+                        <p>Knoppen voor het direct stoppen of herstarten van de simulatie.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sectie 4: Society Expositie & Observaties -->
+        <section class="section">
+            <div class="section__label">
+                <span>04</span>
+                <p>Society Expositie</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Tijdens Society brachten we de opstelling in de praktijk en konden we de reacties van de bezoekers nauwgezet analyseren.
+                </p>
+
+                <!-- CONCEPT IMAGES: Twee video's naast elkaar van de expositie -->
+                <div class="concept-images">
+                    <figure>
+                        <!-- PLAATS HIER: De video van de simulatie op Society zelf -->
+                        <video src="./videos/society-simulatie.mp4" controls style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:4px;"></video>
+                        <figcaption>De simulatie in actie tijdens de Society expositie.</figcaption>
+                    </figure>
+                    <figure>
+                        <!-- PLAATS HIER: De video van "wat ik zie" (jouw operator perspectief / live dashboard) -->
+                        <video src="./videos/society-operator-view.mp4" controls style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:4px;"></video>
+                        <figcaption>Het 'Wizard of Oz' perspectief: wat ik live zag tijdens de sessies.</figcaption>
+                    </figure>
+                </div>
+
+                <p>
+                    De live camera feed op mijn dashboard bleek goud waard. Dit leverde een cruciaal inzicht op tijdens Society: <strong>vrijwel iedereen was na 3 minuten de concentratie kwijt.</strong> 
+                </p>
+                <p>
+                    De AI bleef daarna nog een minuut doorpraten, maar dit voegde amper waarde toe. Het wekte eerder het gevoel van <em>"hoelang duurt dit nog"</em> op. De tekst in het derde deel was simpelweg niet interessant genoeg om de aandacht vast te houden.
+                </p>
+            </div>
+        </section>
+
+        <!-- Final Note: Wat neem ik mee naar Sprint 3 -->
+        <section class="section section--final">
+            <div class="section__label">
+                <span>05</span>
+                <p>Vooruitblik</p>
+            </div>
+
+            <div class="section__content">
+                <div class="final-note">
+                    <h2>Retrospective & Volgende Sprint</h2>
+                    <p>
+                        Society was een succes, maar de opstelling was technisch erg clunky. Omdat ik het tweede scherm niet kon zien, moest ik telkens blind de audio- en cameratoestemmingen regelen voor iedere sessie. 
+                    </p>
+                    <p>
+                        In Sprint 3 ga ik het dashboard radicaal verbeteren naar een volwaardig controlecentrum met: <strong>sessieduur, huidige + volgende tekstfragmenten, camera- en beeldschermoutput, uitgebreide mediaknoppen (stop, pauze, restart), statusindicatoren voor hardwareverbindingen</strong> en de mogelijkheid om <br>geluiden en externe apparaten live aan te sturen</br>.
+                    </p>
+                </div>
+            </div>
+        </section>
+    
+    </main>
+</body>
