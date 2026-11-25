@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sprint 3 | Project</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./main.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="sprint-nav" aria-label="Sprint navigatie">
+        <a class="sprint-nav__btn" href="./index.html">Sprint 1</a>
+        <a class="sprint-nav__btn" href="./sprint2.html">Sprint 2</a>
+        <a class="sprint-nav__btn is-active" href="./sprint3.html" aria-current="page">Sprint 3</a>
+        <button class="sprint-nav__btn" type="button" disabled aria-disabled="true">Sprint 4</button>
+    </nav>
+
+    <main class="article">
+
+        <!-- Hero -->
+        <header class="hero">
+            <div class="hero__content">
+                <span class="eyebrow">Project · Sprint 03</span>
+                <h1>Van last-minute dashboard naar een versimpeld provocatype.</h1>
+                <p class="hero__intro">
+                    In sprint 2 stond het last-minute dashboard zonder styling en
+                    met lastige bediening er vooral om het werkend te krijgen. In
+                    sprint 3 heb ik dat aangepakt: eerst verkennen met Figma AI,
+                    en daarna flink versimpelen.
+                </p>
+            </div>
+
+            <div class="hero__number" aria-hidden="true">
+                03
+            </div>
+        </header>
+
+
+        <!-- Sectie 1: Figma AI & versimpelen -->
+        <section class="section">
+            <div class="section__label">
+                <span>01</span>
+                <p>Figma AI &amp; versimpelen</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Na het last-minute dashboard uit sprint 2 wilde ik het
+                    verbeteren. Mijn eerste idee was om zoveel mogelijk informatie
+                    zichtbaar te maken en de beheerders zoveel mogelijk controle
+                    te geven.
+                </p>
+
+                <p>
+                    Uit nieuwsgierigheid ging ik kijken wat Figma AI met die eisen
+                    zou doen. Daar kwam een mooi, maar erg complex dashboard uit.
+                    Omdat we prototypes maken en geen eindproducten, heb ik dit
+                    vervolgens versimpeld en zoveel mogelijk overbodige features
+                    eruit gehaald.
+                </p>
+
+                <p>
+                    In eerste instantie dacht ik aan naam, scène, scene control,
+                    status van alles, enzovoort. Het probleem is dat 90% van die
+                    opties in principe niet relevant is voor het provocatype.
+                    Daarom heb ik gekeken naar wat echt nodig is, en alleen dat
+                    geïmplementeerd. Het switchen tussen scènes had handig kunnen
+                    zijn voor het testen, maar omdat het geen prioriteit heeft heb
+                    ik het er niet in gezet.
+                </p>
+
+                <div class="concept-images">
+                    <figure>
+                        <img
+                            class="zoomable"
+                            src="./images/figma-ai-initieel.png"
+                            alt="Initiële Figma AI-uitwerking van het dashboard"
+                        >
+                        <figcaption>Initieel Figma AI-design: veel te veel opties en complexiteit.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img
+                            class="zoomable"
+                            src="./images/dashboard-versimpeld.png"
+                            alt="Versimpeld ontwerp van het dashboard"
+                        >
+                        <figcaption>Versimpeld design zonder overbodige ballast.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sectie 2: Dark mode & 3 schermen -->
+        <section class="section">
+            <div class="section__label">
+                <span>02</span>
+                <p>Dark mode &amp; weergave</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Ik heb gekozen voor een dark mode ontwerp zodat het rustig
+                    blijft voor de ogen en past bij de rest van de simulatie.
+                </p>
+
+                <p>
+                    Tijdens demo's wordt er uren achter elkaar naar het scherm gekeken, 
+                    dus het mocht niet irritant zijn aan de
+                    ogen. Daarnaast klopt het met de rest van de simulatie: als
+                    alleen het dashboard wit zou zijn, zou dat raar staan naast de
+                    andere onderdelen.
+                </p>
+
+                <p>
+                    Het vernieuwde design had origineel twee outputs zichtbaar: één
+                    voor de monitor en één voor de camera's, waarbij de beheerder
+                    kon schakelen tussen de twee camera's. Dat werkte prima, maar
+                    voor het gemak hebben we gekozen om toch alle drie schermen
+                    tegelijkertijd zichtbaar te maken, met een optie om in te
+                    zoomen.
+                </p>
+
+                <div class="collage" aria-label="Praktijk en vernieuwd ontwerp van het dashboard">
+                    <figure class="collage__item collage__item--large">
+                        <img
+                            class="zoomable"
+                            src="./images/dashboard-versimpeld-praktijk.png"
+                            alt="Versimpeld dashboard in de praktijk"
+                        >
+                        <figcaption>Versimpeld design in de praktijk</figcaption>
+                    </figure>
+
+                    <figure class="collage__item collage__item--top">
+                        <img
+                            class="zoomable"
+                            src="./images/figma-nieuw.png"
+                            alt="Nieuwer Figma-ontwerp met drie schermen en zoomoptie"
+                        >
+                        <figcaption>Nieuwer Figma-design (3 schermen + zoom)</figcaption>
+                    </figure>
+
+                    <figure class="collage__item collage__item--bottom">
+                        <img
+                            class="zoomable"
+                            src="./images/dashboard-nieuw-praktijk.png"
+                            alt="Nieuwer dashboard-ontwerp in de praktijk"
+                        >
+                        <figcaption>Nieuwer design in de praktijk</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sectie 3: Reistijd, solliciteren & AH-labs -->
+        <section class="section">
+            <div class="section__label">
+                <span>03</span>
+                <p>Reistijd &amp; stage</p>
+            </div>
+
+            <div class="section__content">
+                <p>
+                    Afgelopen sprint had ik door solliciteren en werkzaamheden aan
+                    het spoor te maken met een reistijd die van 3:40 op een dag
+                    opliep naar 5:45 of langer. Met rond 5:30 opstaan en pas om
+                    17:00 of later thuis zijn, was ik vaak te moe om thuis nog
+                    verder aan het project te werken. Dat had veel impact gehad
+                    op wat ik deze sprint kon doen.
+                </p>
+
+                <p>
+                    Daarnaast moest ik me goed voorbereiden op een presentatie voor
+                    de AH-labs, omdat ik die stageplek heel graag wilde hebben.
+                    Inmiddels is het gelukt om de stageplek binnen te halen, dus
+                    daar hoef ik komende sprint geen werk meer aan te besteden.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Sectie 4: Vooruitblik Sprint 4 -->
+        <section class="section section--final">
+            <div class="section__label">
+                <span>04</span>
+                <p>Vooruitblik</p>
+            </div>
+
+            <div class="section__content">
+                <div class="final-note">
+                    <span class="eyebrow">Aankomende sprint</span>
+
+                    <h2>
+                        Final fixes,<br>
+                        opschonen en meer camera's.
+                    </h2>
+
+                    <p>
+                        Komende sprint is voor de groep vooral final fixes en
+                        opschonen. Mijn taak is ervoor te zorgen dat er meerdere
+                        camerabeelden in de simulatie zitten en dat het dashboard
+                        goed werkt.
+                    </p>
+
+                    <p>
+                        Het dashboard werkt momenteel, alleen is het opzetten een
+                        beetje een geklooi — daar wil ik vanaf.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
