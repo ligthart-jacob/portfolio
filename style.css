@@ -317,36 +317,103 @@ figcaption,
    Prototype collage
 -------------------------------------------------- */
 
+/* --------------------------------------------------
+   Prototype collage
+-------------------------------------------------- */
+
 .collage {
     display: grid;
     grid-template-columns: 1.3fr 0.7fr;
-    grid-template-rows: 250px 250px 200px 200px;
-
-    gap: 10px;
+    /* Alleen vaste hoogtes voor de bovenste 2 fotolagen; extra rijen krijgen automatisch hoogte */
+    grid-template-rows: 220px auto 220px auto;
+    grid-auto-rows: auto;
+    column-gap: 10px;
+    row-gap: 0;
     margin: 50px 0 15px;
 }
 
 .collage__item {
-    overflow: hidden;
-    background: var(--surface);
-    margin: 0;
+    display: contents; /* Zorgt dat img en figcaption direct in het grid meedoen */
 }
 
 .collage__item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.4s ease;
+}
 
-    transition:
-        transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1),
-        filter 0.4s ease;
+.collage__item figcaption {
+    margin: 8px 0 18px; /* Ruimte tussen foto en tekst (8px) en naar de volgende rij (18px) */
+    color: #77757a;
+    font-size: 0.75rem;
+    line-height: 1.3;
+}
+
+/* Grote afbeelding links: loopt van rij 1 (foto 1 rechts) t/m rij 3 (foto 2 rechts) */
+.collage__item--large img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+}
+.collage__item--large figcaption {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+/* Rechtsboven */
+.collage__item--top img {
+    grid-column: 2;
+    grid-row: 1;
+}
+.collage__item--top figcaption {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+/* Rechtsonder */
+.collage__item--bottom img {
+    grid-column: 2;
+    grid-row: 3;
+}
+.collage__item--bottom figcaption {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+/* Brede afbeelding (rij 3) */
+.collage__item--wide img {
+    grid-column: 1 / 3;
+    grid-row: 5;
+}
+.collage__item--wide figcaption {
+    grid-column: 1 / 3;
+    grid-row: 6;
+}
+
+/* Laatste twee afbeeldingen (rij 4) */
+.collage__item--small img {
+    grid-column: 1;
+    grid-row: 7;
+}
+.collage__item--small figcaption {
+    grid-column: 1;
+    grid-row: 8;
+}
+
+.collage__item--last img {
+    grid-column: 2;
+    grid-row: 7;
+}
+.collage__item--last figcaption {
+    grid-column: 2;
+    grid-row: 8;
 }
 
 .collage__item:hover img {
-    transform: scale(1.04);
-    filter: brightness(1.1);
+    transform: scale(1.02); /* Matcht met .concept-images */
+    filter: brightness(1.08);
 }
-
 
 /* Grote afbeelding */
 
@@ -492,21 +559,19 @@ figcaption,
 
 .lightbox__dialog {
     position: relative;
+    display: flex;
+    flex-direction: column;
 
     width: min(1200px, 90vw);
     max-height: 90vh;
-
     padding: 12px;
 
     background: #151519;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 8px;
-
-    box-shadow:
-        0 30px 100px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 30px 100px rgba(0, 0, 0, 0.6);
 
     cursor: default;
-
     transform: scale(0.96);
     transition: transform 0.25s ease;
 }
@@ -517,12 +582,9 @@ figcaption,
 
 .lightbox__image {
     display: block;
-
     width: 100%;
-    max-height: calc(90vh - 24px);
-
+    min-height: 0; /* Zorgt dat de afbeelding krimpt om ruimte te maken voor de tekst */
     object-fit: contain;
-
     border-radius: 4px;
 }
 
@@ -561,8 +623,8 @@ figcaption,
 }
 
 .lightbox__caption {
-    padding: 14px 4px 2px;
-
+    flex-shrink: 0; /* Voorkomt dat de tekst wordt samengedrukt of afgekapt */
+    padding: 12px 4px 2px;
     color: #85838a;
     font-size: 0.8rem;
 }
@@ -801,4 +863,12 @@ figcaption,
     opacity: 0.4;
     cursor: not-allowed;
     pointer-events: none;
+}
+
+ul {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    list-style-type: square;
 }
