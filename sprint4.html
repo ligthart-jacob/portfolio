@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sprint 4 | Project</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./main.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="sprint-nav" aria-label="Sprint navigatie">
+        <a class="sprint-nav__btn" href="./index.html">Sprint 1</a>
+        <a class="sprint-nav__btn" href="./sprint2.html">Sprint 2</a>
+        <a class="sprint-nav__btn" href="./sprint3.html">Sprint 3</a>
+        <a class="sprint-nav__btn is-active" href="./sprint4.html" aria-current="page">Sprint 4</a>
+    </nav>
+
+    <main class="article">
+
+        <!-- Hero -->
+        <header class="hero">
+            <div class="hero__content">
+                <span class="eyebrow">Project · Sprint 04</span>
+                <h1>Camera-logica, een nieuwe stem en de laatste loodjes.</h1>
+                <p class="hero__intro">
+                    Deze sprint was mijn doel om de laatste dingen op te lossen in zowel het dashboard 
+                    als de simulatie zelf. Mijn eerste twee taken waren het fixen van de camera's in 
+                    de simulatie en ervoor zorgen dat het dashboard goed werkt.
+                </p>
+            </div>
+
+            <div class="hero__number" aria-hidden="true">
+                04
+            </div>
+        </header>
+
+
+        <!-- Sectie 1: Week 1 -->
+        <section class="section">
+            <div class="section__label">
+                <span>01</span>
+                <p>Week 1 · Camera's &amp; zinslogica</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Ik ben eerst de camerabeelden gaan fixen. Hiervoor moest ik weer de code van de 
+                    simulatie induiken.
+                </p>
+
+                <p>
+                    Omdat dit een AI-gegenereerde hel was, kostte het best wat moeite om vast te stellen 
+                    waar de camerabeelden precies geregeld werden en wat de achterliggende regels waren, 
+                    maar ik heb het uiteindelijk kunnen vinden. Omdat de tekst ter plekke door de AI wordt 
+                    gegenereerd, was dit op een dynamische manier opgebouwd: als de tekst meer dan 3 zinnen 
+                    heeft (exclusief de laatste zin), wordt op zin 2 en 3 de camera aangezet. Bij de 
+                    niet-AI-tekst ging dit een stuk makkelijker en werd er gewoon per zin aangegeven of de 
+                    camera aan moest of niet.
+                </p>
+
+                <p>
+                    Ik heb dit stukje uitgebreid zodat bij meer dan 6 zinnen ook zin 5 en 6 de verborgen 
+                    camera activeren. Daarnaast heb ik het aangepast zodat er niet simpelweg een "camera aan"-signaal 
+                    wordt gestuurd, maar de specifieke index van de camera. Bij het testen kwam ik erachter 
+                    dat de AI maar 5 zinnen genereert en dus niet aan de conditie voldeed. Daarom ben ik 
+                    overgeschakeld naar de <em>no-ai</em> versie (waarbij de zinnen statisch zijn) en heb 
+                    daar 7 zinnen van gemaakt. Dit werkte vervolgens perfect.
+                </p>
+
+                <p>
+                    Toen we het in de praktijk gingen testen, liepen we alleen tegen het probleem aan dat 
+                    de verlengkabel van de camera het signaal niet wilde oppakken, waardoor de verborgen 
+                    camera niet zichtbaar werd. Een groepsgenoot heeft het testen van de kabel op zich 
+                    genomen en ik ben me gaan focussen op een volgende opdracht.
+                </p>
+
+                <!-- Video placeholder voor de camera's in de simulatie -->
+                <div class="media-placeholder">
+                    <span class="eyebrow">Video · Volgt nog</span>
+                    <p>Hier komt de opname van de camerabeelden en het schakelen in de simulatie.</p>
+                    <!-- Zodra je de video hebt, vervang je dit blok door:
+                    <figure class="featured-image">
+                        <video controls preload="metadata" style="width: 100%; border-radius: 4px;">
+                            <source src="./videos/camera-simulatie.mp4" type="video/mp4">
+                        </video>
+                        <figcaption>Camerabeelden en index-schakeling in de simulatie.</figcaption>
+                    </figure>
+                    -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sectie 2: Week 2 -->
+        <section class="section">
+            <div class="section__label">
+                <span>02</span>
+                <p>Week 2 · Stem &amp; camera-indexen</p>
+            </div>
+
+            <div class="section__content">
+                <p class="lead">
+                    Deze week was mijn opdracht om ervoor te zorgen dat de stem beter zou worden, 
+                    en om het instellen van de camera's vanuit het dashboard makkelijker te maken.
+                </p>
+
+                <p>
+                    Ik ben begonnen met kijken naar de stem van GLaDOS (uit de game <em>Portal</em>), omdat 
+                    mijn groepsgenoten dit leuk leek. Hierna heb ik met behulp van AI een testomgeving in 
+                    elkaar gezet waarin het makkelijk is om de stem aan te passen. Ik heb een aantal samples 
+                    gemaakt en ben deze gaan testen. Hier kwam uit dat verstaanbaarheid de voorkeur had boven 
+                    extreme distortie, en die instelling ben ik dus ook gaan gebruiken.
+                </p>
+
+                <!-- Audio vergelijking: 3 samples -->
+                <div class="audio-grid" aria-label="Audio samples van de stemontwikkeling">
+                    <div class="audio-card">
+                        <div class="audio-card__header">
+                            <span class="feature__number">SAMPLE 01</span>
+                            <h3>Origineel / Eerste opzet</h3>
+                        </div>
+                        <p>De eerste test met originele instellingen van de stem.</p>
+                        <audio controls preload="metadata">
+                            <source src="./audio/stem-sample-1.wav" type="audio/wav">
+                            Je browser ondersteunt geen audio-element.
+                        </audio>
+                    </div>
+
+                    <div class="audio-card">
+                        <div class="audio-card__header">
+                            <span class="feature__number">SAMPLE 02</span>
+                            <h3>Betere overflow, iets minder distorsie</h3>
+                        </div>
+                        <p>Stem flowt nu beter van fase naar fase, en de distorsie is iets minder erg</p>
+                        <audio controls preload="metadata">
+                            <source src="./audio/stem-sample-2.wav" type="audio/wav">
+                            Je browser ondersteunt geen audio-element.
+                        </audio>
+                    </div>
+
+                    <div class="audio-card">
+                        <div class="audio-card__header">
+                            <span class="feature__number">SAMPLE 03</span>
+                            <h3>Schone versie</h3>
+                        </div>
+                        <p>De gekozen versie: duidelijk verstaanbaar door het weglaten van distorsie.</p>
+                        <audio controls preload="metadata">
+                            <source src="./audio/stem-sample-3.wav" type="audio/wav">
+                            Je browser ondersteunt geen audio-element.
+                        </audio>
+                    </div>
+                </div>
+
+                <p>
+                    Daarnaast wilde ik ervoor zorgen dat het makkelijker werd om de camera's in de simulatie 
+                    te bepalen. In het dashboard kon je al makkelijk aangeven welke camera je wilde zien als 
+                    <em>front</em> en welke als <em>hidden</em>, alleen in de simulatie was dit nog hardgecodeerd 
+                    op basis van welke USB-poort de camera in zat. Ik heb dit aangepast zodat er nu een globaal 
+                    object is met camera-indexen. Wanneer in het dashboard een camera wordt geselecteerd, wordt 
+                    die specifieke index weggeschreven naar het globale object. Waar voorheen <em>front</em> altijd 
+                    index 1 was en <em>hidden</em> index 2, kan de gebruiker nu zelf bepalen welke camera waar 
+                    komt door ze simpelweg in het dashboard in te stellen.
+                </p>
+
+                <p>
+                    Deze week heb ik verder geen relevante tests kunnen draaien, omdat ik afhankelijk was van 
+                    de volledige simulatie en er nog onderdelen van groepsgenoten misten. Ook moesten we nog veel 
+                    merge requests oplossen doordat sommige issues te ver achterliepen op de 
+                    <code>development</code>-branch. Daarom heb ik geholpen met het merge-proces.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Sectie 3: Week 3 -->
+        <section class="section section--final">
+            <div class="section__label">
+                <span>03</span>
+                <p>Week 3 · Groepstest &amp; planning</p>
+            </div>
+
+            <div class="section__content">
+
+                <p class="lead">
+                    Deze week wilden we de complete simulatie gaan testen, om alle onderdelen samen te zien werken.
+                </p>
+
+
+                    <p>
+                        Deze week wilden we gaan testen, maar we liepen opnieuw tegen een probleem aan. 
+                        Alles wat al af was werkte, maar de echte nieuwe onderdelen die voor goede 
+                        testresultaten moesten zorgen deden het nog niet (mijn eigen onderdelen werkten wel).
+                    </p>
+
+                    <p>
+                        Uiteindelijk hebben we daarom alleen kort mijn onderdelen als groep getest, wat 
+                        allemaal naar behoren werkte. Hierna hebben we de grote test uitgesteld naar donderdag, 
+                        zodat de groepsgenoot die verantwoordelijk is voor de missende onderdelen nog tijd heeft 
+                        om deze te fixen. Op die manier kunnen we alsnog een volledige test draaien en er 
+                        waardevolle data uithalen.
+                    </p>
+
+                    <p>
+                        Als extra ben ik gaan kijken of we de videos in de simulatie kunnen verbeteren, en het script niet meer
+                        AI-gegeneerd maken. Momenteel word het script via AI gedaan, alleen zit er maar een 5% verandering in op het originele script, 
+                        echter duurt het 10-15 seconde om het te genereren. Het geeft ons daarnaast ook minder controle over wat er in welke zin gezegd word.
+                        Ik zit er daarom aan te denken om het script zonder AI te doen, om zo een leuk verhaal te kunnen maken, zonder afhankelijk te zijn van AI.
+                    </p>
+
+                    <div class="media-placeholder">
+                        <p>
+                            Daarnaast ben ik gaan kijken of we de video's in de simulatie kunnen verbeteren. 
+                            Omdat het momenteel een beetje te slop voelt. Tijdens het testen werd dit ook opgemerkt, dat de video's juist een negatief effect hadden op de immersie.
+                        </p>
+                            <figure class="featured-image">
+                                <video controls preload="metadata" style="width: 100%; border-radius: 4px;">
+                                    <source src="./videos/manifestation.mp4" type="video/mp4">
+                                </video>
+                                <figcaption>Video die momenteel afspeelt wanneer de AI boos terug komt.</figcaption>
+                            </figure>
+                    </div>
+
+                    <div class="media-placeholder">
+                        <p>
+                            Ik wil dus kijken of ik dit nog kan veranderen naar een iets realistischer beeld, zodat de controle over het huis beter in beeld word gebracht.
+                            Hiervoor heb ik tot nu toe 3 videos laten genereren die ik samen heb gevoegd tot 1 video. 
+                        </p>
+                            <figure class="featured-image">
+                                <video controls preload="metadata" style="width: 100%; border-radius: 4px;">
+                                    <source src="./videos/Video Project 8.mp4" type="video/mp4">
+                                </video>
+                                <figcaption>Video die ik wil laten afspelen als de AI boos terug komt.</figcaption>
+                            </figure>
+                    </div>
+                    <p>
+                        Met de nieuwe videos hoop ik meer een chaos te kunnen creëren gezien de simulatie dit nog erg mist.
+                        Er zijn wel lichten, een ventilator, en een roomba, alleen voelt het nog heel tam. Door video geluid, en een beter script toe te voegen. Wil ik proberen
+                        om de gebruiker echt bewust te maken van het afnemen van de autonomie.
+                    </p>
+                </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
